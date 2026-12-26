@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Mobile styles first */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+}
+
+.logo,
+.hamburger,
+.actions {
+    padding: 1rem;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    gap: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    background: #333;
+    padding: 0.5rem 0;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+}
+
+.nav-links a:hover,
+.actions a:hover {
+    color: orange;
+}
+
+#menu-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+/* Tablet and desktop */
+@media (min-width: 769px) {
+    .hamburger {
+        display: none;
+    }
+
+    .nav-links,
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+        flex-direction: row;
+        order: 0;
+        width: auto;
+        background: none;
+        padding: 0;
+    }
+}
