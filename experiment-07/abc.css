@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+}
+
+header {
+    background: lightgray;
+    text-align: center;
+    padding: 8px;
+}
+
+.highlight {
+    color: red;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main-nav {
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.user-nav {
+    gap: 7px;
+    margin-top: 7px;
+}
+
+nav a {
+    padding: 6px 3px;
+    color: #551a8b;
+    text-decoration: none;
+}
+
+.main-nav a {
+    background: lightblue;
+}
+
+.user-nav a {
+    background: lightgreen;
+}
